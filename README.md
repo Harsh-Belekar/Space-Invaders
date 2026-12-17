@@ -1,6 +1,6 @@
 # ☄️Space Invaders
 
-![Game Banner](Screenshots/banner.png)
+![Game Banner](Screenshots/banner.svg)
 
 A **Classic-Style 2D Space Shooter** built with **Python** and **Pygame Community Edition (pygame-ce)**.Destroy the **Alien fleet**, Defend your **Spaceship** from **Enemy Fire** and **Meteors**, and complete the **Mission** as **Quickly** as possible.
 
